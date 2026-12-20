@@ -82,18 +82,20 @@
           <div class="contact-card">
             <h3>Une question rapide ?</h3>
 
-            <form>
+            <form action="https://formspree.io/f/xgopybgk" method="POST">
+              <input type="hidden" name="_subject" value="Question rapide - Protec Asphalte">
+              <input type="text" name="_gotcha" style="display:none">
               <div class="grid-2">
-                <input type="text" placeholder="Nom complet" required>
-                <input type="tel" placeholder="Téléphone" required>
+                <input type="text" name="nom" placeholder="Nom complet" required>
+                <input type="tel" name="telephone" placeholder="Téléphone" required>
               </div>
 
               <div class="grid-2">
-                <input type="email" placeholder="Courriel" required>
-                <input type="text" placeholder="Ville">
+                <input type="email" name="email" placeholder="Courriel" required>
+                <input type="text" name="ville" placeholder="Ville">
               </div>
 
-              <textarea placeholder="Votre message" required></textarea>
+              <textarea name="message" placeholder="Votre message" required></textarea>
 
               <button type="submit" class="btn btn-primary">
                 Envoyer le message
